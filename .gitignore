@@ -1,0 +1,17 @@
+# Dependencies
+node_modules/
+
+# Next.js (if you use it later)
+.next/
+out/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Logs
+*.log
